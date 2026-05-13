@@ -16,13 +16,13 @@ export default function Navbar() {
             <div className="hidden lg:flex">
                 <ul className="text-white flex gap-4">
                     <li><Link href="/dashboard/trabajadores">Lista Trabajadores</Link></li>
-{/*                     <li><a className="hover:text-morado active:text-rosa" href="#">Comprar entradas</a></li>
+                    {/*                     <li><a className="hover:text-morado active:text-rosa" href="#">Comprar entradas</a></li>
                     <li><a className="hover:text-morado active:text-rosa" href="#">Tienda</a></li> */}
                 </ul>
             </div>
             <div className={("flex lg:hidden bg-amber-600 absolute w-full min-h-[85vh] top-[15vh] left-0 justify-around items-center ") + (estaAbierto ? ("translate-x-0") : ("translate-x-full"))}>
                 <ul className="text-white items-center gap-4 flex flex-col">
-                    <li><a className="hover:text-morado active:text-rosa" href="#">Próximas fechas</a></li>
+                    <li><Link href="/dashboard/trabajadores">Lista Trabajadores</Link></li>
                     <li><a className="hover:text-morado active:text-rosa" href="#">Comprar entradas</a></li>
                     <li><a className="hover:text-morado active:text-rosa" href="#">Tienda</a></li>
                 </ul>
